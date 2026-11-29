@@ -1,3 +1,8 @@
+# Quick refresh 29 Nov 2026 (weekly auto plan, 2 searches)
+- No new PS2-style trend coverage found; the AI PS2 filter is a 2024 format that keeps resurfacing (knowyourmeme), so our look is familiar, not brand new.
+- Kerala Instagram right now: film-song edits, Bigg Boss Malayalam spoofs, "Pookie CM"-style edits, and North-vs-South "discovering Kerala" reels (ThePrint). The foreigner-discovers-Kerala skit fits that last one.
+- Full /yt-trends refresh still due; the 23 Nov list below is older than a week.
+
 # Trends: 23 Nov 2026
 
 Method: 8 extended web searches across every kind of video (stories, memes, skits, relatable, satisfying, facts; 23 Nov), 3 vidIQ calls (trending animated story Shorts
