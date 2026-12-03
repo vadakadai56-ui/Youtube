@@ -31,3 +31,9 @@ december-eve, gift-glimpse, gran-wrapped, same-tree, snow-globe, sing-door, thre
    last in, he walks to the only stall nobody saw, free hot chocolate. "Go, go, go."
 2. **I Saw You...**: Pickle the dog watches Maya eat turkey at 2 a.m., "and you paid me no mind"; she saved him the biggest slice.
 3. **Oh Yeah?**: Theo (kid) at Mum's office Secret Santa tells everyone their gift, and saves the boss from Uncle Ray's face socks.
+
+## Pitched 3 Dec 2026 (trend: "Genie, you have 4 wishes", Virlo 3 Dec, +7200%)
+**Naalu Wish (Four Wishes)** (meme, 15 to 18 s, Manglish). Host Abhidev rubs an old Horlicks-style steel bottle; Jinnu Chettan the genie
+pops out: "Ninakku 4 wishes und." 1 "Abroad pokanam" → Europe, in the rain, delivery bag. 2 "Salary kooduthal venam" → paid in euros,
+rent in euros. 3 "Amma daily vilikkaruthu" → Amma video-calls every hour instead. 4 "Thirichu naattil pokanam" → Jinnu Chettan shows the
+Christmas flight price, and goes back into the bottle himself. End: "Wish 5 enthaanu? Comment cheyy."
