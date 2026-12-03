@@ -1,0 +1,34 @@
+MUNNOTTU NEENGI NIKKU (meme, Manglish, about 15 s, 9:16)
+Cast: Abhidev (host, 22), Sasi chettan (KSRTC conductor, 50s, whistle, leather bag), Babu chettan (driver, 40s, towel on shoulder)
+Set: one packed red-and-cream state bus, morning rain outside. Camera fixed inside the aisle, looking forward.
+
+0.0-2.0  HOOK
+  Caption (top): "Kerala bus-il ee oru dialogue..."
+  Abhidev squeezes in at the back door. Bus is full.
+  SASI: "Munnottu neengi nikku!"
+
+2.0-5.0  LOCK-IN
+  Abhidev shuffles forward, stuck between an uncle's wet umbrella and a fish basket.
+  SASI: "Munnottu!"
+  ABHIDEV (to camera, deadpan): "Munnottu evide, chetta?"
+
+5.0-8.0  RE-HOOK
+  He is now standing in the ladies' seat row. Three aunties turn and stare at once.
+  SASI: "Kurachoode munnottu!"
+
+8.0-11.0  ESCALATE
+  Abhidev is beside Babu chettan, holding the gear stick.
+  SASI (whistle): "Munnottu!!"
+  Babu stops at a tea shop, hands Abhidev the steering wheel, and gets off.
+
+11.0-14.0  PAYOFF
+  Abhidev is driving the bus. Rain on the windscreen.
+  SASI (still at the back, not looking up): "Munnottu neengi nikku!"
+  ABHIDEV: "Chetta... ini munnottu Kollam aanu."
+
+14.0-15.5  END CARD
+  Caption: "Ningalude bus-il ee chettan undo? Tag cheyy."
+
+Captions: word by word, yellow on "MUNNOTTU" every time it is said (it gets bigger each time).
+Sound: real bus engine idle, rain, Sasi's whistle on every "munnottu", one bell ding on the payoff. Own synth sting on the end card. No trend audio.
+Voices: Abhidev deadpan young; Sasi loud, bored, nasal.
