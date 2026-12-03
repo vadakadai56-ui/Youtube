@@ -1,3 +1,46 @@
+# Trends, 3 Dec 2026 (full /yt-trends refresh)
+
+Sources: Virlo trend tracker (updated 3 Dec 2026, creator counts for the last 7 days), NewEngen TikTok roundup (1 Dec 2026),
+ShortsTrends and YouthVid weekly Shorts charts (this week), holiday calendars. vidIQ skipped: 15 credits left (rule: stop at 20; resets 22 Dec).
+sosial.app and napoleoncat.com could not be read (DNS failed). Current channel rules apply: meme or science only, Manglish, host Abhidev, 10 to 18 s.
+
+| # | Trend | Kind | Evidence (source, date) | Momentum | Shelf life | Fit | Originality | Safety | Days left |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | "Genie, you have 4 wishes" glow-up | skit / transformation | Virlo 3 Dec: 146 creators, +7200%, Fresh | 5 | 4 | 5 | 5 | 5 | 10+ |
+| 2 | "Wait, hold on... who's that?" soft launch | meme / reveal | Virlo 3 Dec: 288 creators, +5660%, Fresh | 5 | 3 | 4 | 4 | 5 | 7 |
+| 3 | "A random day in..." year recap (one clip per month) | seasonal / relatable | NewEngen 1 Dec; December recap season | 4 | 4 (until 31 Dec) | 4 | 4 | 5 | 25 |
+| 4 | "Teacher, don't be angry... because I'm so cute" | meme phrase | Virlo 3 Dec: 126 creators, +3050%, Fresh | 4 | 3 | 3 | 3 | 5 | 6 |
+| 5 | "Wearing vs Styling" | reveal | Virlo 3 Dec: 122 creators, +135%, Fresh | 4 | 3 | 3 | 3 | 5 | 6 |
+| 6 | "My moon my meow" cat version | meme (sound) | Virlo 3 Dec: 482 creators, new, Fresh | 4 | 3 | 2 (copyrighted song) | 2 | 5 | 5 |
+| 7 | Numbered zombie survival stories, second person | serial story | NewEngen 1 Dec | 3 | 4 | 3 | 4 | 4 | 10 |
+| 8 | Mariah "It's Time" / Christmas season open | seasonal | NewEngen 1 Dec (annual) | 4 | 4 | 2 (song) | 2 | 5 | 20 |
+| 9 | Pets and animals comedy dominates the Shorts charts | topic | ShortsTrends / trend tracker 2 Dec | 4 | 5 | 3 | 4 | 5 | 14 |
+| 10 | "In this town everybody goes out partying except me" | relatable POV | Virlo 3 Dec: 221 creators, -35%, Fading | 2 | 1 | 4 | 3 | 5 | 2 |
+| - | Science Shorts | facts | no fresh evidence found this week | unconfirmed | | | | | |
+
+Dates ahead: Hanukkah 4 Dec, winter solstice 21 Dec, Christmas 25 Dec, New Year's Eve 31 Dec.
+
+## Top 3, Dustlight take
+1. **Genie, 4 wishes (Kerala abroad version):** Abhidev gets 4 wishes; every wish comes true in the worst Kerala-abroad way. Meme slot.
+2. **Who's that? soft launch:** Abhidev "soft launches" someone; the reveal is a Kerala thing (Amma's steel tiffin, the KSRTC bus that finally came).
+3. **A random day in 2026:** 12 one-second months of a Kerala year (monsoon, Onam, exam, rain again), Remotion 2D scrapbook.
+
+## Style recipes
+**1. Genie 4 wishes.** Character: Abhidev, stylised cinematic 3D, human proportions; genie is a new character (Quaternius person, blue glow).
+Look: comedy grade, bright; each wish is a hard cut to a new set. Pace: 1 wish per 3 s, a micro-hook on every cut.
+Captions: word by word, yellow keyword per wish ("WISH 1"). Voice: deadpan young Manglish. Sound: our own synth sting on each wish
+(no trend audio), real CC0 rain/phone sounds. Length 15 to 18 s; ending "Wish 5 enthaanu? Comment cheyy."
+
+**2. Who's that?** Character: Abhidev to camera, then a fake-romantic slow-motion reveal. Look: warm, soft "dream" grade that snaps to
+comedy grade on the reveal. Pace: 6 s build, 1 s reveal, 3 s reaction. Captions: big centred "who's that?" then one huge word on the reveal.
+Voice: whisper then deadpan. Sound: own soft piano, record-scratch on the reveal. 10 to 12 s; ending "Ningalude soft launch enthaa?"
+
+**3. A random day in 2026.** Renderer: Remotion 2D scrapbook (2 min build). Character: human-proportioned 2D Abhidev.
+Pace: 1 s per month, label "a random day in JULY" top-left. Captions: month labels only plus one line at the end. Voice: none, then
+one line. Sound: own lo-fi loop, a page-flip per month. 14 s; ending "December inte random day ningal parayu."
+
+---
+# Older notes (kept as history)
 # Quick refresh 29 Nov 2026 (weekly auto plan, 2 searches)
 - No new PS2-style trend coverage found; the AI PS2 filter is a 2024 format that keeps resurfacing (knowyourmeme), so our look is familiar, not brand new.
 - Kerala Instagram right now: film-song edits, Bigg Boss Malayalam spoofs, "Pookie CM"-style edits, and North-vs-South "discovering Kerala" reels (ThePrint). The foreigner-discovers-Kerala skit fits that last one.
