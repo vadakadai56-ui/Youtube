@@ -127,6 +127,13 @@ Metricool's free plan hit its limit at 13:30 on 23 Nov ("You have reached your M
 - Channel: create the "The Lost Toy Room" playlist (public) and set "Related video" on each part to the next part.
 - Old ball-sim Shorts were set to private by the owner.
 
+## Analytics (4 Dec 2026, weekly, last 7 days)
+- YouTube (Windsor, per video): only one video had views this week, "Every evening at 6, he pushes an empty swing." (4 views, 30 s average view duration, 0 likes, comments, shares or subscribers). No other video recorded views.
+- Instagram huss.clip (Windsor, last 30 days): 3 Reels, 279 views total (149, 130, 0). No Reel is near the 10K payout minimum.
+- TikTok: not connected in Windsor; no data. vidIQ not used (15 credits left).
+- By format, look and model: not enough data to compare (one video with 4 views).
+- Three changes for next week: (1) post again; nothing new went live this week, so the channel has no fresh reach. (2) Lead with the owner's own funny skit ideas (he rejected generic trend pitches on 3 Dec). (3) Short Manglish comedy, 10 to 25 s, with a hard punchline in the first 3 s.
+
 ## Analytics (27 Nov 2026, weekly, Windsor: YouTube last 7 days, Instagram last 14 days)
 Nothing new went up after 24 Nov (Dustlight paused, then held for new characters), so these are the 20-23 Nov uploads.
 | Video | YT views | YT avg s | YT likes | YT subs | IG views | IG likes | IG shares |
