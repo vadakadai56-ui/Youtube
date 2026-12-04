@@ -132,7 +132,7 @@ Metricool's free plan hit its limit at 13:30 on 23 Nov ("You have reached your M
 - Instagram huss.clip (Windsor, last 30 days): 3 Reels, 279 views total (149, 130, 0). No Reel is near the 10K payout minimum.
 - TikTok: not connected in Windsor; no data. vidIQ not used (15 credits left).
 - By format, look and model: not enough data to compare (one video with 4 views).
-- Three changes for next week: (1) post again; nothing new went live this week, so the channel has no fresh reach. (2) Lead with the owner's own funny skit ideas (he rejected generic trend pitches on 3 Dec). (3) Short Manglish comedy, 10 to 25 s, with a hard punchline in the first 3 s.
+- Three changes for next week: (1) post again; nothing new went live this week, so the channel has no fresh reach. (2) Lead with the owner's own funny skit ideas (the owner rejected generic trend pitches on 3 Dec). (3) Short Manglish comedy, 10 to 25 s, with a hard punchline in the first 3 s.
 
 ## Analytics (27 Nov 2026, weekly, Windsor: YouTube last 7 days, Instagram last 14 days)
 Nothing new went up after 24 Nov (Dustlight paused, then held for new characters), so these are the 20-23 Nov uploads.
