@@ -31,3 +31,9 @@ How to name them:
 | Oscar | the narrator's brother with the camera | The Snowman | 1 Dec 2026 |
 | Maya | Stan's granddaughter, the narrator | Remember November (meme) | 30 Nov 2026 |
 | Ava | the narrator who stays up at 4 a.m. | The Snowman | 1 Dec 2026 |
+| Babu | chaya kada owner | One Paper | 6 Dec 2026 |
+| Sanju | reads the vada-wrapper paper | One Paper | 6 Dec 2026 |
+| Meera | gets the cinema page | One Paper | 6 Dec 2026 |
+| Kuttan chettan | the uncle who deals the newspaper | One Paper | 6 Dec 2026 |
+| Shaji | gets the sports page | One Paper | 6 Dec 2026 |
+| Vasu chettan | "dead" in the 2019 paper, alive with a vada | One Paper | 6 Dec 2026 |
